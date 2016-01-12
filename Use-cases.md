@@ -17,6 +17,7 @@ What do you want from an authentication provider?
 * Deploying private SSO instances painlessly across an organization
  * We want to remain in control of our users' data
 * Libraries already available for my favourite language/framework
+* Reusing existing persona-integration (as much as possible)?
 
 ## Security concerns
 
