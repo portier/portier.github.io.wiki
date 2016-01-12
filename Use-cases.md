@@ -1,6 +1,8 @@
 Which use cases do we want to support?
 What do you want from an authentication provider?
 
+Note: We don't necessarily want to support everything here.
+
 ## Users
 
 * Painless UX
