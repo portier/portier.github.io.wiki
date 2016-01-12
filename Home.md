@@ -12,3 +12,14 @@ Our goals:
 * Dead smooth user experience
 * Gateway bridges for popular existing protocols (FB, gmail, twitter, github...)
 * Implementations for popular languages, frameworks and applications
+
+Selling points:
+
+* Users
+ * Make it easier to switch between identities. Possibly even manage multiple identities per email address?
+ * Eventually, ID with the browser itself. Better UX.
+  * Similar UX to "x would like to use your ..." -> "x would like to authenticate with [pick profile | new profile]. [Allow] [Allow forever] [Nope]"
+* Developers
+ * No need to register API keys with several services. No need for API keys at all. 
+* Organizations
+ * Can be set up locally and/or with separate identity servers to provide dead-simple SSO internally
