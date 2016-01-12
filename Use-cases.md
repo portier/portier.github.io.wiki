@@ -9,6 +9,7 @@ Note: We don't necessarily want to support everything here.
  * Not having to create new accounts all the time
 * Familiarity
 * Pseudonymity: I want to be able to separate my work, personal, gaming etc profiles
+* Privacy: Shield from logins being logged
 
 ## Developers & organizations
 
@@ -19,7 +20,7 @@ Note: We don't necessarily want to support everything here.
 * Deploying private SSO instances painlessly across an organization
  * We want to remain in control of our users' data
 * Libraries already available for my favourite language/framework
-* Reusing existing persona-integration (as much as possible)?
+* Reusing existing persona-integration as much as possible
 
 ## Security concerns
 
