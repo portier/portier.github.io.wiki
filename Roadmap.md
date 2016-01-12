@@ -4,7 +4,9 @@ This is the plan to support the defined [usecases](https://github.com/letsauth/l
 
 To actually have a login websites use, we should strive to make a first broad prototypical implementation of something that can login. This is a MVP, it could be as easy as sending an email containing a confirmation link.
 
-Setp 1.5: See if this can be iterated on to be a replacement for sites that use Persona currently, without implementing BrowserID.
+### 1.5 Make it useable
+
+See if this can be iterated on to be already a valid replacement for sites that use Persona currently, without implementing BrowserID. All those sites need is a confirmed email adress.
 
 ## 2. Implement BrowserID
 
