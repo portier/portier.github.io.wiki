@@ -21,9 +21,9 @@ The main idea of Persona was that your email address is your identity. But there
 
 ## 4. Implement Browsersupport
 
-To enable BrowserID without the Fallback-IdP being the central anonymity proxy, we need the browser to talk directly to the primary IdP (the email provider). A plugin should do that, minimizing the privacy information leaked by using browserID.
+To enable BrowserID without the Fallback-IdP being the central anonymity proxy, we need the browser to talk directly to the primary IdP (the email provider). A plugin should do that, minimizing the privacy information leaked by using browserID, and getting rid of load time for JS and buttons by using browser UI.
 
-This is important, as the central goal is to bake identity linked to your email into the browser.
+This is important even if BrowserID were dropped before, as the central goal is to bake identity linked to your email into the browser.
 
 ## 5. Work on Framework integration
 
