@@ -10,9 +10,9 @@ See if this can be iterated on to be already a valid replacement for sites that 
 
 ## 2. Implement BrowserID
 
-Persona implements the BrowserID protocol. Re-implementing it would allow to create a drop-in replacement, that would still need changes on sites and IdPs (identity providers), but would be more comfortable and privacy conscious than the prototype in step one. This includes two things:
+Persona implements the [BrowserID protocol](https://developer.mozilla.org/en-US/Persona/Protocol_Overview). Re-implementing it would allow to create a drop-in replacement, that would still need changes on sites and IdPs (Identity Providers), but would be more comfortable and privacy conscious than the prototype in step one. This includes two things:
 
- 1. Re-implement persona.org to provide a fallback IdP
+ 1. Re-implementing the necessary part sof persona.org to provide a fallback IdP 
  2. Making the necessary changes to not become a single point of failure this time
 
 ## 3. Add additional Login Schemes
