@@ -1,0 +1,28 @@
+This is the plan to support the defined [usecases](https://github.com/letsauth/letsauth.github.io/wiki/Use-cases).
+
+## 1. Have a prototype with email login
+
+To actually have a login websites use, we should strive to make a first broad prototypical implementation of something that can login. This is a MVP, it could be as easy as sending an email containing a confirmation link.
+
+Setp 1.5: See if this can be iterated on to be a replacement for sites that use Persona currently, without implementing BrowserID.
+
+## 2. Implement BrowserID
+
+Persona implements the BrowserID protocol. Re-implementing it would allow to create a drop-in replacement, that would still need changes on sites and IdPs (identity providers), but would be more comfortable and privacy conscious than the prototype in step one. This includes two things:
+
+ 1. Re-implement persona.org to provide a fallback IdP
+ 2. Making the necessary changes to not become a single point of failure this time
+
+## 3. Add additional Login Schemes
+
+The main idea of Persona was that your email address is your identity. But there are other means than BrowserID to support that, like OpenID Connect.
+
+## 4. Implement Browsersupport
+
+To enable BrowserID without the Fallback-IdP being the central anonymity proxy, we need the browser to talk directly to the primary IdP (the email provider). A plugin should do that, minimizing the privacy information leaked by using browserID.
+
+This is important, as the central goal is to bake identity linked to your email into the browser.
+
+## 5. Work on Framework integration
+
+Another selling point of Persona was the ease of integrating it into your site by numerous existing modules and gems for virtually all existing Frameworks, including Wordpress and Rails. This project should strife to do the same (this does not have to be the last thing to do).
