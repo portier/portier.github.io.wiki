@@ -20,7 +20,7 @@ Note: We don't necessarily want to support everything here.
 * Deploying private SSO instances painlessly across an organization
  * We want to remain in control of our users' data
 * Libraries already available for my favourite language/framework
-* Reusing existing persona-integration as much as possible
+* Reusing existing Persona-integration as much as possible
 
 ## Security concerns
 
