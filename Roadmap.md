@@ -6,7 +6,7 @@ To actually have a login websites use, we should strive to make a first broad pr
 
 ### 1.5 Make it useable
 
-See if this can be iterated on to be already a valid replacement for sites that use Persona currently, without implementing BrowserID. All those sites need is a confirmed email adress.
+See if this can be iterated on to be already a valid replacement for sites that use Persona currently, without implementing BrowserID. All those sites need is a confirmed email adress, like passwordless.net provides (see also the [examples](https://github.com/letsauth/letsauth.github.io/wiki/Login-solution-example))
 
 ## 2. Implement BrowserID
 
