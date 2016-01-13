@@ -1,6 +1,6 @@
 Authentication is one of the core pillars of today's web. It should be open and free.
 
-Persona was a great protocol that suffered poor marketing and mishandling on Mozilla's part. That can be fixed.
+Persona was a great idea that suffered poor marketing and mishandling on Mozilla's part. That can be fixed.
 
 We want Let's Auth to be a reboot of Persona. We want to learn from its mistakes.
 
