@@ -16,11 +16,12 @@ We want Let's Auth to be a reboot of Persona. We want to learn from its mistakes
  2. Websites learn the user's identity (email address), but not necessarily any additional profile metadata.
  3. Users can freely choose their IdP, and may even self-host their own identity.
  4. RPs (websites) do not have to pre-register with the service or with any IdPs.
- 5. Identity providers do not learn what sites their users are logging in to.*
+ 5. Identity providers do not learn what sites their users are logging in to *
  6. Developers can integrate LA as easy as Persona
 
-Note: For #5, we will aim to minimize tracking by IdPs wherever possible, but we won't consider it a blocker if it is not possible. Per #3, privacy-conscious users are always free to choose a privacy-respecting IdP, or run their own, in order to avoid tracking.
+\* For #5, we will aim to minimize tracking by IdPs wherever possible, but we won't consider it a blocker if it is not possible. Per #3, privacy-conscious users are always free to choose a privacy-respecting IdP, or run their own, in order to avoid tracking.
 
+### Failure Mode
 
 How do we guard against failure of the project? 
  
