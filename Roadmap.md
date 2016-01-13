@@ -1,4 +1,4 @@
-This is the plan to support the defined [usecases](https://github.com/letsauth/letsauth.github.io/wiki/Use-cases).
+This is the plan to support the defined [use cases](https://github.com/letsauth/letsauth.github.io/wiki/Use-cases).
 
 ## 1. Have a prototype with email login
 
