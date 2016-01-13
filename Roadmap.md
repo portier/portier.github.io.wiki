@@ -12,19 +12,19 @@ See if this can be iterated on to be already a valid replacement for sites that 
 
 Persona implements the [BrowserID protocol](https://developer.mozilla.org/en-US/Persona/Protocol_Overview). Re-implementing it would allow to create a drop-in replacement, that would still need changes on sites and IdPs (Identity Providers), but would be more comfortable and privacy conscious than the prototype in step one. This includes two things:
 
- 1. Re-implementing the necessary part sof persona.org to provide a fallback IdP 
+ 1. Re-implementing the necessary parts of persona.org to provide a fallback IdP 
  2. Making the necessary changes to not become a single point of failure this time
 
-## 3. Add additional Login Schemes
+## 3. Add additional login schemes
 
 The main idea of Persona was that your email address is your identity. But there are other means than BrowserID to support that, like OpenID Connect.
 
-## 4. Implement Browsersupport
+## 4. Implement browser support
 
 To enable BrowserID without the Fallback-IdP being the central anonymity proxy, we need the browser to talk directly to the primary IdP (the email provider). A plugin should do that, minimizing the privacy information leaked by using browserID, and getting rid of load time for JS and buttons by using browser UI.
 
 This is important even if BrowserID were dropped before, as the central goal is to bake identity linked to your email into the browser.
 
-## 5. Work on Framework integration
+## 5. Work on framework integration
 
-Another selling point of Persona was the ease of integrating it into your site by numerous existing modules and gems for virtually all existing Frameworks, including Wordpress and Rails. This project should strife to do the same (this does not have to be the last thing to do).
+Another selling point of Persona was the ease of integrating it into your site by numerous existing modules and gems for virtually all existing frameworks, including Wordpress and Rails. This project should strive to do the same (this does not have to be the last thing to do).
