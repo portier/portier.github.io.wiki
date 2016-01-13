@@ -4,22 +4,34 @@ Persona was a great protocol that suffered poor marketing and mishandling on Moz
 
 We want Let's Auth to be a reboot of Persona. We want to learn from its mistakes.
 
-Our goals:
+### Our goals
+ 
+ 1. **Kill the password**
+ 2. Move authentication into the browser, if a first web-based solution would profit
 
-* An open, decentralized authentication protocol
-* Controlled by the community
-* Simple to implement
-* Dead smooth user experience
-* Gateway bridges for popular existing protocols (FB, gmail, twitter, github...)
-* Implementations for popular languages, frameworks and applications
 
-Selling points:
+### Principles
+ 
+ 1. Users do not have site-specific passwords, they only need their IdP credentials.
+ 2. Websites learn the user's identity (email address), but not necessarily any additional profile metadata.
+ 3. Users can freely choose their IdP, and may even self-host their own identity.
+ 4. RPs (websites) do not have to pre-register with the service or with any IdPs.
+ 5. Identity providers do not learn what sites their users are logging in to.*
+ 6. Developers can integrate LA as easy as Persona
 
-* Users
- * Make it easier to switch between identities. Possibly even manage multiple identities per email address?
- * Eventually, ID with the browser itself. Better UX.
-  * Similar UX to "x would like to use your ..." -> "x would like to authenticate with [pick profile | new profile]. [Allow] [Allow forever] [Nope]"
-* Developers
- * No need to register API keys with several services. No need for API keys at all. 
-* Organizations
- * Can be set up locally and/or with separate identity servers to provide dead-simple SSO internally
+Note: For #5, we will aim to minimize tracking by IdPs wherever possible, but we won't consider it a blocker if it is not possible. Per #3, privacy-conscious users are always free to choose a privacy-respecting IdP, or run their own, in order to avoid tracking.
+
+
+How do we guard against failure of the project? 
+ 
+ 1. Self-hostable.
+ 2. Client endpoint must be configurable.
+ 2. We will expose raw email addresses, as Persona currently does.
+
+
+
+
+
+
+
+
