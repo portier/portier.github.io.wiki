@@ -6,5 +6,5 @@ Topics:
 * How to let LA confirm to the RP that an email is valid
 
 2016-01-15 - IRC Notes:
-* ...
-* ...
+* https://imgur.com/ABUNZum
+* Debate over how branded the login UI should be
