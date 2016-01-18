@@ -1,4 +1,4 @@
-Next meeting: 2016-01-18 4PM UTC (#letsauth)
+Next meeting: Thursday 2016-01-21 4PM UTC (#letsauth)
 
 Topics:
 * Async communication: ML? Google groups? forum (dfeed)? subreddit?
