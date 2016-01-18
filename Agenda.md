@@ -5,6 +5,16 @@ Topics:
 * Daemon prototype showcase
 * How to let LA confirm to the RP that an email is valid
 
+2016-01-18 - IRC notes:
+* UX discussions
+ * https://app.moqups.com/dan.callahan@gmail.com/Up2J7m7LWm/view/page/aed0c49fd
+* Google bridge discussion
+ * Leaking identity to websites we're not yet authed with.
+* https://code.google.com/p/chromium/issues/detail?id=136610
+* Avoid looking [like this](http://wanderingtrader.com/wp-content/uploads/2011/01/Universal-Adapter.jpg) at the end.
+
+
 2016-01-15 - IRC Notes:
-* https://imgur.com/ABUNZum
 * Debate over how branded the login UI should be
+
+![](https://i.imgur.com/ABUNZum.jpg?1)
