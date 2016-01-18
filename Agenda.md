@@ -12,7 +12,7 @@ Topics:
  * Leaking identity to websites we're not yet authed with.
 * https://code.google.com/p/chromium/issues/detail?id=136610
 * Avoid looking [like this](http://wanderingtrader.com/wp-content/uploads/2011/01/Universal-Adapter.jpg) at the end.
-
+* Made subreddit public, for now async discussions will be there: https://www.reddit.com/r/letsauth
 
 2016-01-15 - IRC Notes:
 * Debate over how branded the login UI should be
