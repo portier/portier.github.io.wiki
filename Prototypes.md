@@ -1,0 +1,2 @@
+ - https://www.reddit.com/r/letsauth/comments/41lusx/minimal_prototype/
+ - https://github.com/stephank/authproto
