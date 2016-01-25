@@ -1,7 +1,7 @@
-Next meeting: Friday 2016-01-26 4PM UTC (#letsauth)
+Next meeting: Friday 2016-01-29 4PM UTC (#letsauth)
 
 Topics:
-* Daemon prototype showcase
+* OIDC Daemon prototype showcase or development state
 
 2016-01-25 - IRC notes:
  * Current prototypes lead to the question how the RP-LA protocol will work, based on callahads suggestion he/we will build an prototype using OIDC for that part (see https://www.reddit.com/r/letsauth/comments/42l0ty/browser_rp_la_protocol/)
