@@ -1,34 +1,31 @@
 This is the plan to support the defined [use cases](https://github.com/letsauth/letsauth.github.io/wiki/Use-cases).
 
-## 1. Have a prototype with email login
+## 1. Have a prototype with email login (&#10003;)
 
 To actually have a login websites use, we should strive to make a first broad prototypical implementation of something that can login. This is a MVP, it could be as easy as sending an email containing a confirmation link.
 
 *Current prototypes:*
   
- 1. https://github.com/stephank/authproto
- 2. https://www.reddit.com/r/letsauth/comments/41lusx/minimal_prototype/
+ 1. [Email authentication prototype](https://github.com/stephank/authproto)
+ 2. [Prototype with OIDC tokens](https://www.reddit.com/r/letsauth/comments/41lusx/minimal_prototype/)
+ 3. [Prototype with OIDC Implicit Flow](https://github.com/callahad/authbackend), [Demo](https://lademorp.herokuapp.com)
 
-### 1.5 Make it useable
+## 2. Build a good demo site showcasing the prototype
 
-See if this can be iterated on to be already a valid replacement for sites that use Persona currently, without implementing BrowserID. All those sites need is a confirmed email adress, like passwordless.net provides (see also the [examples](https://github.com/letsauth/letsauth.github.io/wiki/Login-solution-example))
+This includes designing about a proper default login UI
 
-## 2. Implement BrowserID
+## 3. Make it production ready
 
-Persona implements the [BrowserID protocol](https://developer.mozilla.org/en-US/Persona/Protocol_Overview). Re-implementing it would allow to create a drop-in replacement, that would still need changes on sites and IdPs (Identity Providers), but would be more comfortable and privacy conscious than the prototype in step one. This includes two things:
+The LA server needs to be secure enough and hardened to not be able to use it to generate spam  (+rate-limiting). Additional idea was to implement it in a language that allows to provide one binary file to self-hosters.
 
- 1. Re-implementing the necessary parts of persona.org to provide a fallback IdP 
- 2. Making the necessary changes to not become a single point of failure this time
-
-## 3. Add additional login schemes
+## 4. Add additional login schemes
 
 The main idea of Persona was that your email address is your identity. But there are other means than BrowserID to support that, like OpenID Connect.
 
-## 4. Implement browser support
-
-To enable BrowserID without the Fallback-IdP being the central anonymity proxy, we need the browser to talk directly to the primary IdP (the email provider). A plugin should do that, minimizing the privacy information leaked by using browserID, and getting rid of load time for JS and buttons by using browser UI.
-
-This is important even if BrowserID were dropped before, as the central goal is to bake identity linked to your email into the browser.
+*Current login schemes:*
+  
+ 1. Email
+ 2. OpenID for gmail
 
 ## 5. Work on framework integration
 
