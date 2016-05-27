@@ -14,6 +14,8 @@ To actually have a login websites use, we should strive to make a first broad pr
 
 This includes designing about a proper default login UI
 
+*Current Demo*: https://lademorp.herokuapp.com/
+
 ## 3. Make it production ready
 
 The LA server needs to be secure enough and hardened to not be able to use it to generate spam  (+rate-limiting). Additional idea was to implement it in a language that allows to provide one binary file to self-hosters.
