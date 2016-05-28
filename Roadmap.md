@@ -32,3 +32,7 @@ The main idea of Persona was that your email address is your identity. But there
 ## 5. Work on framework integration
 
 Another selling point of Persona was the ease of integrating it into your site by numerous existing modules and gems for virtually all existing frameworks, including Wordpress and Rails. This project should strive to do the same (this does not have to be the last thing to do).
+
+*Existing modules*:
+
+ * [Ruby/Sinatra](https://github.com/onli/sinatra-browserid/tree/letsauth)
