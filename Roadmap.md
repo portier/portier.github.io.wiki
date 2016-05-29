@@ -20,6 +20,8 @@ This includes designing about a proper default login UI
 
 The LA server needs to be secure enough and hardened to not be able to use it to generate spam  (+rate-limiting). Additional idea was to implement it in a language that allows to provide one binary file to self-hosters.
 
+1. [LA server implementation in Rust](https://github.com/djc/ladaemon) (builds one binary)
+
 ## 4. Add additional login schemes
 
 The main idea of Persona was that your email address is your identity. But there are other means than BrowserID to support that, like OpenID Connect.
